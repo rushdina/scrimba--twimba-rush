@@ -126,7 +126,7 @@ const updateTweetDom = (tweet) => {
   // Only the clicked tweet
   const tweetElement = document.getElementById(`tweet-${tweet.uuid}`);
   if (!tweetElement) return;
-  tweetElement.outerHTML = createTweetHtml(tweet);
+  tweetElement.outerHTML = createTweetHtml(tweet); // .outerHTML replaces the entire DOM element with new HTML
 };
 
 // ====== Event Delegation ======
@@ -186,7 +186,7 @@ document.addEventListener("click", (e) => {
       tweetText: replyText,
     });
     replyInput.value = "";
-    updateTweetDom(tweet); // partial update
+    updateTweetDom(tweet); // only updates the targetted tweet element
     document.getElementById(`replies-${tweet.uuid}`).classList.remove("hidden");
   }
 
@@ -196,7 +196,7 @@ document.addEventListener("click", (e) => {
     const tweetElement = document.getElementById(
       `tweet-${target.dataset.delete}`
     );
-    if (tweetElement) tweetElement.remove(); // remove only the tweet DOM
+    if (tweetElement) tweetElement.remove(); // .remove() is only for removing the DOM HTML element from the rendered page
   }
 
   // Delete reply
@@ -210,4 +210,5 @@ document.addEventListener("click", (e) => {
 
 // ====== Initial Render ======
 renderFeed();
+
 
