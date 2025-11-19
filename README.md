@@ -41,4 +41,4 @@ Twimba (Twitter + Scrimba) is a mini Twitter clone. Tweets, likes, retweets, and
 
 ## 📚 Sources & References
 - Scrimba course: [Scrimba Frontend Developer Career Path](https://scrimba.com/frontend-path-c0j)
-- Icons: [Font Awesome](https://fontawesome.com/)
+- Font Awesome icons: [Font Awesome](https://fontawesome.com/)
