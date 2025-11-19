@@ -1,7 +1,7 @@
 # 🐦 Twimba 
 
 A solo project from the [Scrimba Frontend Developer Career Path](https://scrimba.com/frontend-path-c0j).  
-Twimba (Twitter + Scrimba) is a mini Twitter clone. Tweets, likes, retweets, and replies are dynamically generated from a JavaScript array, making the feed fully scalable and interactive. Users can post tweets, reply to tweets, like, retweet, and delete their own content.
+Twimba (Twitter + Scrimba) is a mini Twitter clone that allows users to post tweets, like, reply, and retweet dynamically. The feed updates in real time using JavaScript arrays and DOM manipulation.
 
 ## 🛠️ Technologies
 - HTML5  
@@ -9,30 +9,26 @@ Twimba (Twitter + Scrimba) is a mini Twitter clone. Tweets, likes, retweets, and
 - JavaScript (ES6)
 
 ## 🚀 Features
-- Dynamically renders tweets from a JavaScript data file.
-- Displays user handle, profile picture, tweet text, like count, retweets, and replies.
-- Interactive icons for like, retweet, and reply, updated in real time.
+- Dynamic rendering of tweets from a JavaScript data array.
+- Post, like, retweet, and reply functionality, updated in real time.
+- Interactive reply threading with collapsible replies.
 - Reply system where users can post responses to any tweet (threaded view).
-- Collapsible reply sections for a cleaner feed layout.
-- Delete functionality where users can delete only their own tweets and replies.
-- Semantic HTML structure with accessible, responsive UI.
-- Partial DOM updates where only modified tweets are re-rendered for better performance.
+- Delete tweets/replies for the current user.
+- Partial DOM updates for better performance.
 
 ## 🧠 What I Learned / Process
-- Practiced **DOM manipulation** and **template rendering** using JavaScript.
-- Implemented **event delegation** to handle clicks on dynamic elements efficiently.
-- Used **data attributes** to connect UI elements with their underlying tweet data.
-- Reinforced understanding of array methods like `.map()`, `.filter()`, `.forEach()`, `.find()`, and `.findIndex()`.
-- Implemented **reply threading**, where each tweet maintains its own nested list of replies.
-- Learned to create **reusable UI components** (`createTweetHtml()`, `updateTweetDom()`) for cleaner, maintainable code.
-- Improved code scalability and performance using **partial DOM rendering**.
+- Practiced **DOM manipulation** and **template rendering** in JS.
+- Implemented **event delegation** for handling dynamic UI interactions.
+- Managed **tweet data and state** with arrays and objects.
+- Built reusable functions for cleaner, maintainable code.
+- Learned **partial DOM rendering** to optimize performance.
 
 ## 💡 Future Improvements
-- Save tweets, likes, retweets, and replies to localStorage so that data persists on reload.
-- Add tweet editing functionality for the current user.
-- Introduce multiple user profiles or login simulation, allowing switching between different users.
-- Timestamp feature, showing when tweets and replies were created.
-- Add a dark/light mode toggle.
+- Save tweets, likes, retweets, and replies to localStorage.
+- Add tweet editing functionality.
+- Introduce multiple user profiles/login simulation.
+- Show timestamps for tweets and replies.
+- Dark/light mode toggle.
 - Improve responsive design for mobile users.
   
 ## 🖼️ Preview
@@ -42,4 +38,4 @@ Twimba (Twitter + Scrimba) is a mini Twitter clone. Tweets, likes, retweets, and
 ## 📚 Sources & References
 - Scrimba course: [Scrimba Frontend Developer Career Path](https://scrimba.com/frontend-path-c0j)
 - Font Awesome icons: [Font Awesome](https://fontawesome.com/)
-- Image assets provided by Scrimba for the project
+- Image assets provided by Scrimba
