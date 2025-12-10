@@ -14,7 +14,7 @@ Users can post, like, retweet, reply, and delete tweets, with the feed updating 
 - Delete tweets/replies for the current user.
 - Partial DOM updates for better performance.
 
-## 🧠 What I Learned 
+## 🧩 Concepts Practiced 
 - DOM manipulation & template rendering.
 - Event delegation for dynamic elements.
 - State management with arrays and objects.
