@@ -3,7 +3,7 @@
 A mini **Twitter clone**. Users can post, like, retweet, reply to, and delete tweets. Fully dynamic using JavaScript.
 
 ## 🖼️ Preview
-🔗 Live Demo: https://scrimba-twimba-rushdina.netlify.app/
+🔗 Live Demo: https://twimba-rushdina.netlify.app/
 
 ![Twimba Preview](images/screenshot-twimba.png)
 
@@ -28,5 +28,5 @@ A mini **Twitter clone**. Users can post, like, retweet, reply to, and delete tw
 - Save tweets, like and retweets to `localStorage`
 
 ## 🙌 Acknowledgements
-- **Scrimba course:** [Scrimba Frontend Developer Career Path](https://scrimba.com/frontend-path-c0j)
-- **Image assets:** Provided by Scrimba
+- Solo project from [Scrimba Frontend Developer Career Path](https://scrimba.com/frontend-path-c0j)
+- Image assets from [Scrimba](https://scrimba.com/frontend-path-c0j)
