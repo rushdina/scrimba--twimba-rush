@@ -19,7 +19,7 @@ A mini **Twitter clone**. Users can post, like, retweet, reply to, and delete tw
 - Using `UUID`s to uniquely identify tweets
 - Handling nested interactions in a feed-style UI
 
-## Additional improvements by me
+## ✨ Stretch Implementations
 - Add a reply to a specific tweet
 - Delete a tweet
 
